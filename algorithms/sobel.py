@@ -55,7 +55,7 @@ def _sobel_kernels(ksize: int) -> tuple[np.ndarray, np.ndarray]:
 
 
 def apply_sobel(img: np.ndarray, ksize: str = "3", direction: str = "Both") -> np.ndarray:
-    """Deteksi tepi menggunakan operator Sobel manual tanpa cv2.Sobel.
+    """Deteksi tepi menggunakan operator Sobel
 
     Langkah:
       1. Konversi citra ke grayscale (luminansi BT.601).
