@@ -3,7 +3,16 @@
 Aplikasi desktop pengolahan citra digital (Python · PySide6 · OpenCV) sesuai PRD v2.0.
 Prinsip utama: **Apply-Based Processing** – tidak ada pemrosesan tanpa tombol Apply.
 
-## Menjalankan
+## Download & Jalankan Langsung (Windows — Tanpa Python)
+
+Ingin langsung menjalankan aplikasi tanpa menginstall Python atau build manual?
+
+1. Unduh **`Pixora-Windows.zip`** (± 119 MB) dari halaman [GitHub Releases (`v1.0.0`)](https://github.com/MichaelB232/Pixora/releases/tag/v1.0.0) atau lewat [tautan unduh langsung](https://github.com/MichaelB232/Pixora/releases/download/v1.0.0/Pixora-Windows.zip).
+2. **Ekstrak** file ZIP tersebut terlebih dahulu (klik kanan → *Extract All...*).
+3. Buka folder `Pixora` hasil ekstrak, lalu klik dua kali **`Pixora.exe`**.
+   - Jika muncul peringatan Windows SmartScreen (*"Windows protected your PC"*), klik **More info** → **Run anyway**.
+
+## Menjalankan dari Source Code (Python)
 
 ```bash
 pip install -r requirements.txt
